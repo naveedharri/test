@@ -1,0 +1,19 @@
+{
+  "name": "hello-world-marketplace",
+  "owner": {
+    "name": "Test Author",
+    "email": "test@example.com"
+  },
+  "plugins": [
+    {
+      "name": "hello-world",
+      "source": "./plugins/hello-world",
+      "description": "A test plugin that demonstrates Claude Code plugin structure and workflow.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Test Author"
+      },
+      "keywords": ["test", "hello-world", "starter", "scaffold"]
+    }
+  ]
+}
